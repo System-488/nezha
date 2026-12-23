@@ -1,0 +1,37 @@
+system488: 1
+kind: part
+title: Nezha brick cage
+summary: A cage around the Nezha breakout board, so it can be mounted any way up. Four flat prints and 11 friction pins.
+status: draft
+kits: [nezha]
+group: robots
+facts:
+  - { label: Fits, value: "ELECFREAKS Nezha Breakout Board V2, with its micro:bit" }
+  - { label: Size, value: "11 × 11 units, 6 high (87.6 × 87.6 × 47.6 mm)" }
+  - { label: Prints, value: "4: two sides and two end bars" }
+  - { label: Mounts with, value: Friction pins }
+tags: [cage, mount]
+hardware:
+  - { item: "Friction pins, 2 units long", count: 11 }
+uses:
+  - bought/nezha-breakout-v2
+source: src/brick_frame.scad
+view: [-1.0, -1.4, 0.9]
+pieces:
+  - { id: side_j, label: J side, note: "Bottom rail, top rail and two corner posts", stl: assembly/side_j.stl, colour: "#e8c547",
+      model: { scad: src/brick_frame.scad, set: { part: side_j } } }
+  - { id: side_iic, label: IIC side, note: "The J side's mirror image", stl: assembly/side_iic.stl, colour: "#f29a00",
+      model: { scad: src/brick_frame.scad, set: { part: side_iic } } }
+  - { id: bar_bottom, label: Bottom end bar, note: "Pins into the board's end holes", stl: assembly/bar_bottom.stl, colour: "#4a7fd0",
+      model: { scad: src/brick_frame.scad, set: { part: bar_bottom } } }
+  - { id: bar_top, label: Top end bar, note: The same print as the bottom one, stl: assembly/bar_top.stl, colour: "#4a7fd0",
+      model: { scad: src/brick_frame.scad, set: { part: bar_top } } }
+  - { id: pins, label: Friction pins, note: "11, 2 units long", hardware: true, stl: assembly/pins.stl, colour: "#3b3e41",
+      model: { scad: src/brick_frame.scad, set: { part: pins } } }
+  - { id: brick, label: Nezha breakout board, note: With its micro:bit, bought: bought/nezha-breakout-v2, stl: assembly/brick.stl, colour: "#d8d8d8",
+      model: { scad: src/brick_frame.scad, set: { part: brick } } }
+prints:
+  - { title: J side, set: Cage, stl: [stl/side_j.stl], count: 1 }
+  - { title: IIC side, set: Cage, stl: [stl/side_iic.stl], count: 1 }
+  - { title: End bar, set: Cage, stl: [stl/end_bar.stl], count: 2 }
+  - { title: All four pieces, set: One bed, stl: [stl/plate.stl], count: 1, note: "Both sides and both end bars, 122 × 114 mm" }

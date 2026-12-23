@@ -1,0 +1,17 @@
+system488: 1
+kind: bought
+title: Nezha motor
+summary: A stand-in for the ELECFREAKS Nezha smart motor, for designing frames and mounts around it.
+status: draft
+maker: ELECFREAKS
+measured: false
+kits: [nezha]
+facts:
+  - { label: Box, value: "71.6 × 23.6 × 23.6 mm, long edges rounded" }
+  - { label: Output, value: "22 mm disc with a cross axle hole and four pin holes on a 16 mm circle" }
+  - { label: Pin holes, value: "Through the box: a 2 × 2 group round the output axis and one more along" }
+source: src/nezha_motor.scad
+pieces:
+  - { id: body, label: Box, stl: stl/body.stl, colour: "#f2f2ee", model: { scad: src/nezha_motor.scad, set: { part: body } } }
+  - { id: output, label: Output, stl: stl/output.stl, colour: "#e0201b", model: { scad: src/nezha_motor.scad, set: { part: output } } }
+  - { id: socket, label: 4P4C socket, stl: stl/socket.stl, colour: "#a5a8ac", model: { scad: src/nezha_motor.scad, set: { part: socket } } }

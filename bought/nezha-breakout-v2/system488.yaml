@@ -1,0 +1,28 @@
+system488: 1
+kind: bought
+title: Nezha Breakout Board V2
+summary: A stand-in for the ELECFREAKS Nezha Breakout Board V2 with a micro:bit in it, for designing mounts and cages around it.
+status: draft
+maker: ELECFREAKS
+measured: true
+kits: [nezha]
+facts:
+  - { label: Size, value: "80 × 60 × 43.7 mm (caliper)" }
+  - { label: Pin holes, value: "Four in the sides, five in the motor end, on the 8 mm grid" }
+  - { label: Accurate, value: "Envelope, pin holes and sockets; buttons, LEDs and the micro:bit's details are cosmetic" }
+source: src/nezha_breakout.py
+pieces:
+  - { id: grey, label: Base, note: "Lower case, with the pin holes", stl: stl/grey.stl, colour: "#3a3b40" }
+  - { id: white, label: Top, note: "Upper case, ridge, button housing", stl: stl/white.stl, colour: "#d7d5cb" }
+  - { id: jack, label: 4P4C sockets, note: "J1–J4, IIC, M1–M4", stl: stl/jack.stl, colour: "#7e8289" }
+  - { id: jack_dark, label: Socket backs, stl: stl/jack_dark.stl, colour: "#0b0b0d" }
+  - { id: gold, label: Contacts, stl: stl/gold.stl, colour: "#975d0a" }
+  - { id: iic, label: IIC mark, stl: stl/iic.stl, colour: "#0629ad" }
+  - { id: j, label: J mark, stl: stl/j.stl, colour: "#c03202" }
+  - { id: m, label: M mark, stl: stl/m.stl, colour: "#ad0a06" }
+  - { id: pcb, label: micro:bit, note: 51.6 × 42 × 1.6 mm, stl: stl/pcb.stl, colour: "#202024" }
+  - { id: led, label: LEDs, stl: stl/led.stl, colour: "#bcad8f" }
+  - { id: switch, label: Buttons, stl: stl/switch.stl, colour: "#202020" }
+  - { id: dot, label: Button caps, stl: stl/dot.stl, colour: "#404045" }
+  - { id: usb, label: USB, stl: stl/usb.stl, colour: "#7c828c" }
+  - { id: button, label: Power button, stl: stl/button.stl, colour: "#c40605" }

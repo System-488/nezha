@@ -1,0 +1,11 @@
+system488: 1
+kind: kit
+title: Nezha
+summary: ELECFREAKS Nezha, a micro:bit board with ports for motors, servos and sensors, and motors with cross-axle outputs. The kit our two-plate robot is built on.
+status: started
+start: github:System-488/nezha-gripper/builds/nezha-gripper
+facts:
+- {label: Controller, value: 'micro:bit on the Nezha breakout board'}
+- {label: Motors, value: 'Nezha motors, with cross-axle outputs'}
+- {label: Software, value: 'MakeCode, in blocks or Python, with the Nezha extension'}
+- {label: Connects with, value: Friction pins and cross axles}

@@ -1,0 +1,9 @@
+system488: 1
+package:
+  title: Nezha robot parts
+  summary: Printed parts and measured stand-ins for robots built on the ELECFREAKS Nezha breakout board, its motors and its sensors.
+  licence: CC0-1.0
+  authors:
+    - name: The LEAGUE of Amazing Programmers
+      url: https://jointheleague.org
+  homepage: https://3d.busboom.org/nezha-brick-cage/

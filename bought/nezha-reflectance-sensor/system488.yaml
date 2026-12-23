@@ -1,0 +1,18 @@
+system488: 1
+kind: bought
+title: 4-channel reflectance sensor
+summary: A stand-in for the 4-channel reflectance (line) sensor used on the Nezha robots, with its three brackets, for designing mounts around it.
+status: draft
+maker: Not recorded
+measured: true
+kits: [nezha]
+facts:
+  - { label: Sensors, value: "Four TCRT5000 along one edge, facing down" }
+  - { label: Brackets, value: "Three, each 3 units long, with pin holes 16 mm apart: two rows on the grid, one row empty between" }
+  - { label: Accurate, value: "Holes, bracket outlines and the back's heights (from a scan, about 0.2 mm); the sensors' size and the board's thickness are guessed" }
+source: src/reflectance_sensor.scad
+pieces:
+  - { id: pcb, label: Board, stl: stl/pcb.stl, colour: "#00bfff", model: { scad: src/reflectance_sensor.scad, set: { part: pcb } } }
+  - { id: brackets, label: Brackets, note: Six pin holes, stl: stl/brackets.stl, colour: "#f2f2ee", model: { scad: src/reflectance_sensor.scad, set: { part: brackets } } }
+  - { id: back_parts, label: "Socket block, button", stl: stl/back_parts.stl, colour: "#4169e1", model: { scad: src/reflectance_sensor.scad, set: { part: back_parts } } }
+  - { id: sensors, label: Sensors, note: Four TCRT5000, stl: stl/sensors.stl, colour: "#222222", model: { scad: src/reflectance_sensor.scad, set: { part: sensors } } }
